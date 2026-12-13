@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0e14">
+  <meta name="description" content="PUBG ID INFO BD - PUBG Mobile public player profile lookup demo.">
+  <title>PUBG ID INFO BD | Player Lookup</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="PUBG ID INFO BD home">
+      <span class="brand-mark">P<span>•</span></span>
+      <span><strong>PUBG ID <em>INFO BD</em></strong><small>PLAYER INTELLIGENCE PORTAL</small></span>
+    </a>
+    <nav><a href="#lookup">Player Lookup</a><a href="#how">How it works</a><span class="status"><i></i> SYSTEM ONLINE</span></nav>
+  </header>
+
+  <main>
+    <section class="hero" id="lookup">
+      <div class="eyebrow"><span></span> PUBG MOBILE PLAYER LOOKUP</div>
+      <h1>KNOW YOUR<br><span>PLAYER PROFILE.</span></h1>
+      <p class="hero-copy">Search a Player ID to view available public profile information.</p>
+      <form id="searchForm" class="search-panel">
+        <label for="playerId">PLAYER ID / UID</label>
+        <div class="search-row">
+          <div class="input-wrap"><span class="search-icon">⌕</span><input id="playerId" name="playerId" inputmode="numeric" autocomplete="off" maxlength="15" placeholder="Enter 6–15 digit Player ID" required></div>
+          <button id="searchButton" type="submit"><span>SEARCH PLAYER</span><b>→</b></button>
+        </div>
+        <div class="search-foot"><span>● Public profile lookup</span><span>Never enter your password or OTP</span></div>
+      </form>
+      <div id="message" class="message" role="status" aria-live="polite"></div>
+    </section>
+
+    <section id="result" class="result hidden" aria-live="polite"></section>
+
+    <section class="feature-strip" id="how">
+      <div><span class="feature-icon">⌕</span><strong>QUICK SEARCH</strong><small>Look up by numeric Player ID</small></div>
+      <div><span class="feature-icon">◈</span><strong>PROFILE OVERVIEW</strong><small>See available public details</small></div>
+      <div><span class="feature-icon">▣</span><strong>MOBILE READY</strong><small>Designed for every screen</small></div>
+    </section>
+
+    <section class="notice">
+      <div class="notice-icon">!</div>
+      <div><strong>Important information</strong><p>This is an independent community project and is not affiliated with or endorsed by PUBG MOBILE, Tencent or Krafton. Data availability depends on a lawful, authorized provider. Demo results are illustrative and are not real player records.</p></div>
+    </section>
+  </main>
+  <footer><span>© <span id="year"></span> PUBG ID INFO BD</span><span>COMMUNITY PROFILE LOOKUP · NOT AN OFFICIAL PUBG SERVICE</span></footer>
+  <script src="/app.js"></script>
+</body>
+</html>
